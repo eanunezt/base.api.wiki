@@ -1,0 +1,1 @@
+![](https://cdn-ajfbi.nitrocdn.com/GuYcnotRkcKfJXshTEEKnCZTOtUwxDnm/assets/images/optimized/rev-3aeab7c/www.astera.com/wp-content/uploads/2019/06/Database-schema.png)
